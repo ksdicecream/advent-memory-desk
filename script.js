@@ -20,7 +20,7 @@ document.onkeydown = function (event) {
 
     // c. limit: don't let them leave the desk
     if (x < 0) x = 0;
-    if (x > 700) x = 700;
+    if (x > 600) x = 600;
     if (y < 0) y = 0;
     if (y > 300) y = 300;
 
