@@ -1,7 +1,7 @@
-// 1. grab the glass from the page
+// 1. grab the glass, the objects, and the stage from the page
 const glass = document.querySelector(".magnifying-glass");
-const website = document.querySelector("#website");
 const paws = document.querySelectorAll(".object");
+const stage = document.querySelector(".stage");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -30,9 +30,12 @@ document.onkeydown = function (event) {
 
     console.log(x, y);
 
+    // e. check: is the glass on an object? zoom it and open its drawer
+    stage.className = "stage";
     for(const paw of paws) {
         if (x === paw.offsetLeft && y === paw.offsetTop) {
             paw.classList.add("big");
+            stage.classList.add("open-" + paw.id);
         } else {
             paw.classList.remove("big");
         }
