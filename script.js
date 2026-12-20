@@ -34,6 +34,7 @@ document.onkeydown = function (event) {
     stage.className = "stage";
     for(const paw of paws) {
         if (x === paw.offsetLeft && y === paw.offsetTop) {
+            new Audio('audio.m4a').play();
             paw.classList.add("big");
             stage.classList.add("open-" + paw.id);
         } else {
